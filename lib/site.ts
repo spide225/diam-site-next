@@ -6,7 +6,8 @@ export const site = {
   url: "https://diam-sieurgroup.com",
   description:
     "DIAM SIEUR GROUP : location d'engins de chantier, aménagement d'intérieur et import-export à Abidjan, Côte d'Ivoire.",
-  email: "contact@diam-sieurgroup.ci",
+  // Adresse à créer une fois le domaine diam-sieurgroup.com acheté.
+  email: "contact@diam-sieurgroup.com",
   phones: ["+225 07 58 25 37 10", "+225 01 01 75 15 06"],
   address: "Yopougon, Abidjan",
   city: "Abidjan, Côte d'Ivoire",
